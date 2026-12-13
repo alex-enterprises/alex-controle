@@ -4,5 +4,5 @@ Arquivos gerados pelo AleX Painel. Não edite à mão: tudo é assinado digitalm
 recusa qualquer arquivo alterado.
 
 - `licencas.json`: códigos dos computadores liberados e bloqueados.
-- `versao.json`: versão atual do AleX.
+- `versao-protegida.json`: versão atual do AleX (protegido).
 - `versoes/`: pacotes das versões, cifrados.
